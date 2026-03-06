@@ -1,0 +1,57 @@
+.name {
+color: #333366;
+font-family: 'Museo Slap', sans-serif;
+font-weight: 100;
+font-size: 1.75rem;
+margin-left: 1.5rem;
+}
+  
+.description {
+color: #000000;
+font-family: 'Avenir Next Condensed';
+font-weight: 100;
+font-size: 1.25rem;
+margin-top: .125rem;
+}
+
+/*.box {
+    width: 100px;
+    color:#758FCC;
+}*/
+
+.title {
+color: #4162AF;
+font-family: 'Museo Slap', sans-serif;
+font-weight: 100;
+font-size: 4.75rem;
+margin-top: 6rem;
+margin-left: 4rem;
+}
+
+._assignment {
+color: #758FCC;
+font-family: 'Avenir Next Condensed';
+font-weight: 300;
+font-size: 3.25rem;
+}
+
+._assignment-description {
+  display:inline-block;
+  color: #333366;
+  font-weight: 100;
+  font-size: 2.5rem;
+  margin-bottom: 2.25rem;
+  margin-left: .75rem;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  padding-top: 1.75rem;
+  padding-left: 1.75rem;
+}
+
+a {
+  text-decoration: none;
+}
